@@ -1,0 +1,13 @@
+cluster,representative_pathway,pathway_id,related_pathways,genes,overlap,pathway_size,fold_enrichment,fdr,mouse_articles,max_cluster_genes_from_one_article,loso_robust,sensitivity,sens_detail
+1,Interleukin-4 and Interleukin-13 signaling,R-HSA-6785807,1,BCL2 CASP3 CREB1 FN1 HIF1A IL4 IL4R IL5 NOS2 SOD1 TGFB1 TNF TP53,9,111,27.8,1e-08,6,5,12/12,4/4,all_organisms=yes records_ge2=yes direct_record=yes mouse_ctd_background=yes
+2,Transcriptional regulation of white adipocyte differentiation,R-HSA-381340,5,ADIPOQ CEBPA CEBPB FABP4 PPARG SLC2A4 TGFB1 TNF,8,84,32.6,2e-08,3,6,11/12,3/4,all_organisms=yes records_ge2=yes direct_record=no mouse_ctd_background=yes
+3,Nitric oxide stimulates guanylate cyclase,R-HSA-392154,1,NOS2 NOS3 PRKG1 TRPC6,3,23,44.7,0.0038,4,1,12/12,4/4,all_organisms=yes records_ge2=yes direct_record=yes mouse_ctd_background=yes
+4,Syndecan interactions,R-HSA-3000170,3,COL1A1 FN1 SOD1 TGFB1 TRPC6,3,27,38.1,0.0052,3,3,11/12,3/4,all_organisms=yes records_ge2=yes direct_record=no mouse_ctd_background=yes
+5,Differentiation of T cells,R-HSA-9945266,1,IL4 IL4R IL5 TNF,4,88,15.6,0.0058,2,3,11/12,2/4,all_organisms=yes records_ge2=no direct_record=no mouse_ctd_background=yes
+6,Peptide hormone metabolism,R-HSA-2980736,0,AGT FSHB INS LHB,4,86,15.9,0.0058,3,2,11/12,2/4,all_organisms=yes records_ge2=no direct_record=no mouse_ctd_background=yes
+7,Intrinsic Pathway for Apoptosis,R-HSA-109606,0,BCL2 CASP3 TP53,3,55,18.7,0.014,2,3,11/12,4/4,all_organisms=yes records_ge2=yes direct_record=yes mouse_ctd_background=yes
+8,Transcriptional regulation of granulopoiesis,R-HSA-9616222,0,CEBPA CEBPB CREB1,3,58,17.7,0.014,2,2,10/12,3/4,all_organisms=yes records_ge2=yes direct_record=no mouse_ctd_background=yes
+9,Extra-nuclear estrogen signaling,R-HSA-9009391,0,BCL2 CREB1 NOS3,3,75,13.7,0.027,4,1,10/12,4/4,all_organisms=yes records_ge2=yes direct_record=yes mouse_ctd_background=yes
+10,Transcriptional regulation by RUNX3,R-HSA-8878159,0,CCN2 TGFB1 TP53,3,86,12.0,0.033,2,2,10/12,3/4,all_organisms=yes records_ge2=yes direct_record=no mouse_ctd_background=yes
+11,Signaling by ALK in cancer,R-HSA-9700206,1,CEBPB FN1 TP53,3,93,11.1,0.035,3,1,9/12,1/4,all_organisms=no records_ge2=yes direct_record=no mouse_ctd_background=no
+12,Integration of energy metabolism,R-HSA-163685,0,ADIPOQ FASN INS,3,108,9.5,0.046,1,3,11/12,1/4,all_organisms=yes records_ge2=no direct_record=no mouse_ctd_background=no

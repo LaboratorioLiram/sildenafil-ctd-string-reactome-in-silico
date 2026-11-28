@@ -1,0 +1,27 @@
+Python 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+Platform Windows-11-10.0.26200-SP0
+
+pandas       3.0.1
+numpy        2.4.4
+scipy        1.18.0
+networkx     3.6.1
+matplotlib   3.11.0
+sklearn      1.9.0
+requests     2.34.2
+openpyxl     3.1.5
+
+Settings
+  STRING: Homo sapiens (9606), functional network, required score 0.700, no additional interactors
+  Louvain: networkx louvain_communities, weight = STRING combined score, seed = 42
+  Reactome: release 97 (ReactomePathways.gmt), pathways of 5-500 genes, one-sided hypergeometric test
+  FDR: Benjamini-Hochberg over pathways with >= 1 input gene; significant = FDR < 0.05 and >= 3 genes
+  Clustering: scikit-learn AgglomerativeClustering, average linkage, precomputed 1 - Jaccard, cut at distance <= 0.5
+  Random seeds: Louvain 42; figure layout spring_layout seed 3 (layout only)
+
+Input files (outputs/input_manifest.tsv)
+file	url	bytes	last_modified	sha256	retrieved_utc
+CTD_chem_gene_ixns.csv.gz	https://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz	43621134	(already downloaded)	eb4f3f90bad431e87c891f23e4e52d0dc4686108ac2c114789bafeef29a1057b	2026-11-28T13:59:14Z
+Homo_sapiens.gene_info.gz	https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz	5177385	(already downloaded)	404d6631da530a97d5b8c601953a78bc0b97af1249d51f606a9d1875e33c55fc	2026-11-28T13:59:14Z
+ReactomePathways.gmt.zip	https://download.reactome.org/97/ReactomePathways.gmt.zip	298479	(already downloaded)	8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4	2026-11-28T13:59:14Z
+
+STRING version: [{"string_version": "12.5", "stable_address": "https://version-12-5.string-db.org"}]

@@ -1,0 +1,98 @@
+item,manuscript,reproduced,match
+CTD genes for sildenafil citrate,79,79,yes
+genes mapped to human symbols,77,77,yes
+"primary set (Mus musculus), genes",35,35,yes
+"distinct PubMed articles, 77 mapped genes",56,56,yes
+"distinct PubMed articles, 35 mouse genes",12,12,yes
+articles for PDE5A / NOS3 / CASP3 / VEGFA / BCL2,17 / 7 / 6 / 5 / 4,17 / 7 / 6 / 5 / 4,yes
+STRING version,12.5,12.5,yes
+"STRING edges (35 genes, score >= 0.700)",109,109,yes
+expected edges,19,19,yes
+PPI enrichment P,6.3e-45,6.3e-45,yes
+genes connected,33,33,yes
+largest component,31,31,yes
+hubs TNF / INS / TGFB1 / PPARG (degree),19 / 17 / 15 / 13,19 / 17 / 15 / 13,yes
+edges with experimental/database/co-expression evidence,47%,47%,yes
+Louvain communities (sizes),"9, 8, 7, 7, 2","9, 8, 7, 7, 2",yes
+Reactome background genes,11990,11990,yes
+significant pathways (primary),24,24,yes
+clusters (primary),12,12,yes
+all organisms: pathways / clusters,78 / 36,78 / 36,yes
+"clusters also significant, all organisms",11,11,yes
+"clusters also significant, restricted background",10,10,yes
+restricted background size (Reactome genes studied in mice),10407,10405,NO
+"clusters also significant, >= 2 records",9,9,yes
+"clusters also significant, direct record",7,4,NO
+leave-one-study-out analyses,12,12,yes
+Table 5 cluster 1: representative,Interleukin-4 and Interleukin-13 signaling,Interleukin-4 and Interleukin-13 signaling,yes
+Table 5 cluster 1: overlap/size,9/111,9/111,yes
+Table 5 cluster 1: FDR (2 significant digits),1.0e-08,1.0e-08,yes
+Table 5 cluster 1: articles (max genes from one article),6 (5),6 (5),yes
+Table 5 cluster 1: LOSO,12/12,12/12,yes
+Table 5 cluster 1: sensitivity,4/4,4/4,yes
+Table 5 cluster 2: representative,Transcriptional regulation of white adipocyte differentiation,Transcriptional regulation of white adipocyte differentiation,yes
+Table 5 cluster 2: overlap/size,8/84,8/84,yes
+Table 5 cluster 2: FDR (2 significant digits),2.0e-08,2.0e-08,yes
+Table 5 cluster 2: articles (max genes from one article),3 (6),3 (6),yes
+Table 5 cluster 2: LOSO,11/12,11/12,yes
+Table 5 cluster 2: sensitivity,4/4,3/4,NO
+Table 5 cluster 3: representative,Nitric oxide stimulates guanylate cyclase,Nitric oxide stimulates guanylate cyclase,yes
+Table 5 cluster 3: overlap/size,3/23,3/23,yes
+Table 5 cluster 3: FDR (2 significant digits),4.0e-03,3.8e-03,yes (rounding)
+Table 5 cluster 3: articles (max genes from one article),4 (1),4 (1),yes
+Table 5 cluster 3: LOSO,12/12,12/12,yes
+Table 5 cluster 3: sensitivity,4/4,4/4,yes
+Table 5 cluster 4: representative,Syndecan interactions,Syndecan interactions,yes
+Table 5 cluster 4: overlap/size,3/27,3/27,yes
+Table 5 cluster 4: FDR (2 significant digits),5.0e-03,5.2e-03,yes (rounding)
+Table 5 cluster 4: articles (max genes from one article),3 (3),3 (3),yes
+Table 5 cluster 4: LOSO,11/12,11/12,yes
+Table 5 cluster 4: sensitivity,4/4,3/4,NO
+Table 5 cluster 5: representative,Differentiation of T cells,Differentiation of T cells,yes
+Table 5 cluster 5: overlap/size,4/88,4/88,yes
+Table 5 cluster 5: FDR (2 significant digits),6.0e-03,5.8e-03,yes (rounding)
+Table 5 cluster 5: articles (max genes from one article),2 (3),2 (3),yes
+Table 5 cluster 5: LOSO,11/12,11/12,yes
+Table 5 cluster 5: sensitivity,3/4,2/4,NO
+Table 5 cluster 6: representative,Peptide hormone metabolism,Peptide hormone metabolism,yes
+Table 5 cluster 6: overlap/size,4/86,4/86,yes
+Table 5 cluster 6: FDR (2 significant digits),6.0e-03,5.8e-03,yes (rounding)
+Table 5 cluster 6: articles (max genes from one article),3 (2),3 (2),yes
+Table 5 cluster 6: LOSO,11/12,11/12,yes
+Table 5 cluster 6: sensitivity,3/4,2/4,NO
+Table 5 cluster 7: representative,Intrinsic Pathway for Apoptosis,Intrinsic Pathway for Apoptosis,yes
+Table 5 cluster 7: overlap/size,3/55,3/55,yes
+Table 5 cluster 7: FDR (2 significant digits),1.4e-02,1.4e-02,yes
+Table 5 cluster 7: articles (max genes from one article),2 (3),2 (3),yes
+Table 5 cluster 7: LOSO,11/12,11/12,yes
+Table 5 cluster 7: sensitivity,3/4,4/4,NO
+Table 5 cluster 8: representative,Transcriptional regulation of granulopoiesis,Transcriptional regulation of granulopoiesis,yes
+Table 5 cluster 8: overlap/size,3/58,3/58,yes
+Table 5 cluster 8: FDR (2 significant digits),1.4e-02,1.4e-02,yes
+Table 5 cluster 8: articles (max genes from one article),2 (2),2 (2),yes
+Table 5 cluster 8: LOSO,10/12,10/12,yes
+Table 5 cluster 8: sensitivity,3/4,3/4,yes
+Table 5 cluster 9: representative,Extra-nuclear estrogen signaling,Extra-nuclear estrogen signaling,yes
+Table 5 cluster 9: overlap/size,3/75,3/75,yes
+Table 5 cluster 9: FDR (2 significant digits),2.7e-02,2.7e-02,yes
+Table 5 cluster 9: articles (max genes from one article),4 (1),4 (1),yes
+Table 5 cluster 9: LOSO,10/12,10/12,yes
+Table 5 cluster 9: sensitivity,4/4,4/4,yes
+Table 5 cluster 10: representative,Transcriptional regulation by RUNX3,Transcriptional regulation by RUNX3,yes
+Table 5 cluster 10: overlap/size,3/86,3/86,yes
+Table 5 cluster 10: FDR (2 significant digits),3.3e-02,3.3e-02,yes
+Table 5 cluster 10: articles (max genes from one article),2 (2),2 (2),yes
+Table 5 cluster 10: LOSO,10/12,10/12,yes
+Table 5 cluster 10: sensitivity,3/4,3/4,yes
+Table 5 cluster 11: representative,Signaling by ALK in cancer,Signaling by ALK in cancer,yes
+Table 5 cluster 11: overlap/size,3/93,3/93,yes
+Table 5 cluster 11: FDR (2 significant digits),3.5e-02,3.5e-02,yes
+Table 5 cluster 11: articles (max genes from one article),3 (1),3 (1),yes
+Table 5 cluster 11: LOSO,9/12,9/12,yes
+Table 5 cluster 11: sensitivity,1/4,1/4,yes
+Table 5 cluster 12: representative,Integration of energy metabolism,Integration of energy metabolism,yes
+Table 5 cluster 12: overlap/size,3/108,3/108,yes
+Table 5 cluster 12: FDR (2 significant digits),4.6e-02,4.6e-02,yes
+Table 5 cluster 12: articles (max genes from one article),1 (3),1 (3),yes
+Table 5 cluster 12: LOSO,11/12,11/12,yes
+Table 5 cluster 12: sensitivity,1/4,1/4,yes

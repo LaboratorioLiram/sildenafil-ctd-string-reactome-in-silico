@@ -1,0 +1,4 @@
+file	url	bytes	last_modified	sha256	retrieved_utc
+CTD_chem_gene_ixns.csv.gz	https://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz	43621134	(already downloaded)	eb4f3f90bad431e87c891f23e4e52d0dc4686108ac2c114789bafeef29a1057b	2026-11-28T13:59:14Z
+Homo_sapiens.gene_info.gz	https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz	5177385	(already downloaded)	404d6631da530a97d5b8c601953a78bc0b97af1249d51f606a9d1875e33c55fc	2026-11-28T13:59:14Z
+ReactomePathways.gmt.zip	https://download.reactome.org/97/ReactomePathways.gmt.zip	298479	(already downloaded)	8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4	2026-11-28T13:59:14Z

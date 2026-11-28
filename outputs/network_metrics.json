@@ -1,0 +1,50 @@
+{
+ "string_version": "12.5",
+ "species": 9606,
+ "required_score": 0.7,
+ "louvain_seed": 42,
+ "nodes": 35,
+ "edges": 109,
+ "density": 0.1832,
+ "connected_genes": 33,
+ "connected_components_with_edges": 2,
+ "largest_component": 31,
+ "average_degree": 6.23,
+ "top_degree": [
+  [
+   "TNF",
+   19
+  ],
+  [
+   "INS",
+   17
+  ],
+  [
+   "TGFB1",
+   15
+  ],
+  [
+   "PPARG",
+   13
+  ],
+  [
+   "HIF1A",
+   11
+  ],
+  [
+   "TP53",
+   11
+  ]
+ ],
+ "expected_edges": 19,
+ "ppi_enrichment_p": 6.28e-45,
+ "edges_with_non_text_mining_evidence": 51,
+ "pct_edges_with_non_text_mining_evidence": 46.8,
+ "louvain_community_sizes": [
+  9,
+  8,
+  7,
+  7,
+  2
+ ]
+}

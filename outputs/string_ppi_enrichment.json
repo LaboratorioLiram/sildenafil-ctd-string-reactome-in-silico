@@ -1,0 +1,10 @@
+[
+ {
+  "number_of_nodes": 35,
+  "number_of_edges": 109,
+  "average_node_degree": 6.23,
+  "local_clustering_coefficient": 0.457,
+  "expected_number_of_edges": 19,
+  "p_value": 6.28e-45
+ }
+]

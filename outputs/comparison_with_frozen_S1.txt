@@ -1,0 +1,13 @@
+Current CTD file vs frozen Supplementary Table S1
+identifiers in current CTD file: 79 | in frozen S1: 79 | in both: 79
+human_symbol     identical in 79 of 79; differing: none
+mapped           identical in 79 of 79; differing: none
+articles_all     identical in 79 of 79; differing: none
+articles_mouse   identical in 79 of 79; differing: none
+in_primary_set   identical in 79 of 79; differing: none
+pmids_all        identical in 79 of 79; differing: none
+pmids_mouse      identical in 79 of 79; differing: none
+only in current: none
+only in frozen : none
+mapped genes: 77 | primary set (Mus musculus): 35
+distinct PMIDs across mapped genes (all organisms): 56 | across the primary set in mouse: 12

@@ -1,0 +1,45 @@
+{
+ "primary": {
+  "background": 11990,
+  "input": 35,
+  "pathways_tested": 488,
+  "significant_pathways": 24,
+  "clusters": 12
+ },
+ "sensitivity": {
+  "all_organisms": {
+   "input_genes": 77,
+   "input_in_background": 75,
+   "background": 11990,
+   "pathways": 78,
+   "clusters": 36,
+   "primary_clusters_recovered": 11
+  },
+  "records_ge2": {
+   "input_genes": 36,
+   "input_in_background": 35,
+   "background": 11990,
+   "pathways": 56,
+   "clusters": 22,
+   "primary_clusters_recovered": 9
+  },
+  "direct_record": {
+   "input_genes": 17,
+   "input_in_background": 17,
+   "background": 11990,
+   "pathways": 16,
+   "clusters": 5,
+   "primary_clusters_recovered": 4
+  },
+  "mouse_ctd_background": {
+   "input_genes": 35,
+   "input_in_background": 35,
+   "background": 10405,
+   "pathways": 21,
+   "clusters": 10,
+   "primary_clusters_recovered": 10
+  }
+ },
+ "loso_analyses": 12,
+ "sens_restricted_background_size": 10405
+}

@@ -1,0 +1,3 @@
+ctd_gene_symbol,ctd_gene_id,per_record_count,organisms,human_symbol,mapped,articles_all,articles_mouse,in_primary_set,pmids_mouse,pmids_all,note
+GLUT1,38109,1,Mus musculus,,No,1,1,No,38059649,38059649,Not mapped to a human gene (excluded from the analyses)
+PDE5,582146,1,,,No,1,0,No,,21714539,Not mapped to a human gene (excluded from the analyses)
