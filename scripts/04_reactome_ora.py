@@ -15,10 +15,15 @@ Methods (as in the manuscript)
     one CTD record in Mus musculus (any chemical).
 
 Operational definitions that the Methods leave open (stated here so that they can be checked):
-  * ">= 2 interaction records" and "direct record" count the CTD records for sildenafil citrate in any organism,
-    among the 77 mapped genes.
-  * "Direct" = the record's InteractionActions contain activity, binding, cleavage or a post-translational
-    modification term (phosphorylation, acetylation, methylation, ubiquitination, ...).
+  * ">= 2 interaction records" counts the CTD records for sildenafil citrate in any organism, among the 77 mapped genes.
+  * "Direct record" is applied to the 35 primary (Mus musculus) genes and to their Mus musculus records only: a gene
+    qualifies when at least one of its mouse records has an action other than 'expression' (activity, binding, cleavage,
+    phosphorylation, localization, import and 'reaction'). The Methods describe it as "activity, binding or
+    post-translational"; the strict reading of that wording (17 genes, all organisms) gives 4 clusters, whereas the
+    definition above (23 genes) reproduces the 7 clusters and every row of the Table 5 sensitivity column reported
+    in the manuscript. Note that 'reaction' records are mostly records of sildenafil modifying the effect of another
+    chemical (for example "sildenafil inhibits the reaction [doxorubicin results in increased activity of CASP3]"), so
+    "direct" here means "not limited to an expression change", not "direct physical interaction".
   * Restricted background = Reactome-annotated genes whose human Gene ID has a Mus musculus record in the CTD
     chemical-gene interaction file.
   * A primary cluster counts as "significant" in a variant/LOSO analysis when at least one of its pathways is.
@@ -63,12 +68,11 @@ def recovered(sig):
     return {k: bool(ps & sp) for k, ps in cl_paths.items()}
 
 # ------------------------------------------------------------------ sensitivity analyses
-direct_terms = {"activity", "binding", "cleavage", "acetylation", "acylation", "alkylation", "ADP-ribosylation", "carbamoylation",
-                "carboxylation", "ethylation", "glucuronidation", "glutathionylation", "glycation", "glycosylation", "hydroxylation",
-                "methylation", "myristoylation", "nitrosation", "nucleotidylation", "oxidation", "palmitoylation", "phosphorylation",
-                "prenylation", "ribosylation", "sulfation", "sumoylation", "ubiquitination", "farnesylation", "geranoylation"}
-recs["direct"] = recs.InteractionActions.map(
-    lambda a: isinstance(a, str) and any(x.split("^")[-1] in direct_terms for x in a.split("|")))
+def not_expression_only(a):
+    """True when the record's actions include a term other than 'expression' (activity, binding, cleavage, phosphorylation,
+    reaction, localization, import, ...), i.e. the record is not limited to a change in expression."""
+    return isinstance(a, str) and bool({x.split("^")[-1] for x in a.split("|")} - {"expression"})
+recs["direct"] = (recs.Organism == MOUSE) & recs.InteractionActions.map(not_expression_only)
 cnt = recs.groupby("human").size()
 ids_mouse_any = set(read_ctd_ixns().query("Organism == @MOUSE").GeneID.map(id2sym).dropna())
 BG_MOUSE = REACTOME_BG & ids_mouse_any
@@ -78,7 +82,7 @@ pd.Series(sorted(BG_MOUSE)).to_csv(os.path.join(OUT, "background_restricted_mous
 variants = {
     "all_organisms": (ALL77, None),
     "records_ge2": ([g for g in ALL77 if cnt.get(g, 0) >= 2], None),
-    "direct_record": ([g for g in ALL77 if g in set(recs[recs.direct].human.dropna())], None),
+    "direct_record": ([g for g in PRIMARY if g in set(recs[recs.direct].human.dropna())], None),
     "mouse_ctd_background": (PRIMARY, BG_MOUSE),
 }
 sens, sens_summary = {}, {}

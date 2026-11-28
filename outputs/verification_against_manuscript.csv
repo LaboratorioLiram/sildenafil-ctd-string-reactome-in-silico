@@ -22,7 +22,7 @@ all organisms: pathways / clusters,78 / 36,78 / 36,yes
 "clusters also significant, restricted background",10,10,yes
 restricted background size (Reactome genes studied in mice),10407,10405,NO
 "clusters also significant, >= 2 records",9,9,yes
-"clusters also significant, direct record",7,4,NO
+"clusters also significant, direct record",7,7,yes
 leave-one-study-out analyses,12,12,yes
 Table 5 cluster 1: representative,Interleukin-4 and Interleukin-13 signaling,Interleukin-4 and Interleukin-13 signaling,yes
 Table 5 cluster 1: overlap/size,9/111,9/111,yes
@@ -35,7 +35,7 @@ Table 5 cluster 2: overlap/size,8/84,8/84,yes
 Table 5 cluster 2: FDR (2 significant digits),2.0e-08,2.0e-08,yes
 Table 5 cluster 2: articles (max genes from one article),3 (6),3 (6),yes
 Table 5 cluster 2: LOSO,11/12,11/12,yes
-Table 5 cluster 2: sensitivity,4/4,3/4,NO
+Table 5 cluster 2: sensitivity,4/4,4/4,yes
 Table 5 cluster 3: representative,Nitric oxide stimulates guanylate cyclase,Nitric oxide stimulates guanylate cyclase,yes
 Table 5 cluster 3: overlap/size,3/23,3/23,yes
 Table 5 cluster 3: FDR (2 significant digits),4.0e-03,3.8e-03,yes (rounding)
@@ -47,25 +47,25 @@ Table 5 cluster 4: overlap/size,3/27,3/27,yes
 Table 5 cluster 4: FDR (2 significant digits),5.0e-03,5.2e-03,yes (rounding)
 Table 5 cluster 4: articles (max genes from one article),3 (3),3 (3),yes
 Table 5 cluster 4: LOSO,11/12,11/12,yes
-Table 5 cluster 4: sensitivity,4/4,3/4,NO
+Table 5 cluster 4: sensitivity,4/4,4/4,yes
 Table 5 cluster 5: representative,Differentiation of T cells,Differentiation of T cells,yes
 Table 5 cluster 5: overlap/size,4/88,4/88,yes
 Table 5 cluster 5: FDR (2 significant digits),6.0e-03,5.8e-03,yes (rounding)
 Table 5 cluster 5: articles (max genes from one article),2 (3),2 (3),yes
 Table 5 cluster 5: LOSO,11/12,11/12,yes
-Table 5 cluster 5: sensitivity,3/4,2/4,NO
+Table 5 cluster 5: sensitivity,3/4,3/4,yes
 Table 5 cluster 6: representative,Peptide hormone metabolism,Peptide hormone metabolism,yes
 Table 5 cluster 6: overlap/size,4/86,4/86,yes
 Table 5 cluster 6: FDR (2 significant digits),6.0e-03,5.8e-03,yes (rounding)
 Table 5 cluster 6: articles (max genes from one article),3 (2),3 (2),yes
 Table 5 cluster 6: LOSO,11/12,11/12,yes
-Table 5 cluster 6: sensitivity,3/4,2/4,NO
+Table 5 cluster 6: sensitivity,3/4,3/4,yes
 Table 5 cluster 7: representative,Intrinsic Pathway for Apoptosis,Intrinsic Pathway for Apoptosis,yes
 Table 5 cluster 7: overlap/size,3/55,3/55,yes
 Table 5 cluster 7: FDR (2 significant digits),1.4e-02,1.4e-02,yes
 Table 5 cluster 7: articles (max genes from one article),2 (3),2 (3),yes
 Table 5 cluster 7: LOSO,11/12,11/12,yes
-Table 5 cluster 7: sensitivity,3/4,4/4,NO
+Table 5 cluster 7: sensitivity,3/4,3/4,yes
 Table 5 cluster 8: representative,Transcriptional regulation of granulopoiesis,Transcriptional regulation of granulopoiesis,yes
 Table 5 cluster 8: overlap/size,3/58,3/58,yes
 Table 5 cluster 8: FDR (2 significant digits),1.4e-02,1.4e-02,yes

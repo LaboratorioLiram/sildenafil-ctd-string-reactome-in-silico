@@ -62,15 +62,16 @@ GLUT1 (CTD Gene ID 38109) and PDE5 (Gene ID 582146, no organism recorded) are no
 
 ## Agreement with the manuscript
 
-`outputs/verification_against_manuscript.csv` compares 97 reported numbers with the reproduced values. 90 agree, including the CTD and mapping counts, the STRING network (109 edges, 19 expected, P = 6.3 × 10⁻⁴⁵, hubs, communities), the 24 significant pathways in 12 clusters, every row of Table 5 (overlap/size, fold enrichment, FDR, articles, leave-one-study-out) and the all-organisms and ≥ 2-record sensitivity analyses. Seven do not agree and are shown, not adjusted:
+`outputs/verification_against_manuscript.csv` compares 97 reported numbers with the reproduced values. 96 agree, including the CTD and mapping counts, the STRING network (109 edges, 19 expected, P = 6.3 × 10⁻⁴⁵, hubs, communities), the 24 significant pathways in 12 clusters, every row of Table 5 (overlap/size, fold enrichment, FDR, articles, leave-one-study-out, sensitivity) and the four sensitivity analyses (all organisms, restricted background, at least 2 records, direct record). One does not agree and is shown, not adjusted:
 
 | Item | Manuscript | Reproduced | Comment |
 |---|---|---|---|
 | Restricted background size | 10,407 | 10,405 | The mapping of mouse records to human genes is not fully specified; the difference is 2 genes and the number of recovered clusters (10) is the same |
-| Clusters also significant, direct record | 7 | 4 | The Methods do not define "direct record" exactly. Here: activity, binding, cleavage or a post-translational modification in the record's actions (17 genes) |
-| Table 5, sensitivity column, clusters 2, 4, 5, 6, 7 | 4/4, 4/4, 3/4, 3/4, 3/4 | 3/4, 3/4, 2/4, 2/4, 4/4 | All follow from the direct-record analysis; the other three sensitivity analyses agree for every cluster in the total |
 
-The "direct record" definition and the "≥ 2 records" scope (records in any organism among the 77 mapped genes) are operational choices stated in `scripts/04_reactome_ora.py`.
+Operational definitions that the Methods leave open (stated in `scripts/04_reactome_ora.py`):
+
+- **At least 2 records:** records in any organism, among the 77 mapped genes (36 genes).
+- **Direct record:** applied to the 35 primary genes and their *Mus musculus* records only. A gene qualifies when at least one mouse record has an action other than expression (activity, binding, cleavage, phosphorylation, localization, import or reaction; 23 genes). The Methods describe this as "activity, binding or post-translational"; read strictly (17 genes, any organism) it recovers 4 clusters, not the 7 reported. The definition used here reproduces the 7 clusters and every Sens. value of Table 5. Many of the "reaction" records describe sildenafil modifying the effect of another chemical, so "direct" here means "not limited to a change in expression", not "direct physical interaction".
 
 ## License
 

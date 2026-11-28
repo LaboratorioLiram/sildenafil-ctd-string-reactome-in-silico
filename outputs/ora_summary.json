@@ -24,12 +24,12 @@
    "primary_clusters_recovered": 9
   },
   "direct_record": {
-   "input_genes": 17,
-   "input_in_background": 17,
+   "input_genes": 23,
+   "input_in_background": 23,
    "background": 11990,
-   "pathways": 16,
-   "clusters": 5,
-   "primary_clusters_recovered": 4
+   "pathways": 15,
+   "clusters": 8,
+   "primary_clusters_recovered": 7
   },
   "mouse_ctd_background": {
    "input_genes": 35,
