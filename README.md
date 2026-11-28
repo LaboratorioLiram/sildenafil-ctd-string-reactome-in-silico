@@ -41,6 +41,7 @@ python scripts/run_all.py
 | `string_edges.tsv`, `string_ppi_enrichment.json`, `string_version.json`, `network_metrics.json`, `node_table.csv`, `louvain_communities.csv` | STRING network and its analysis |
 | `ora_primary_all_tested.csv`, `ora_primary_significant_clustered.csv` | Complete primary enrichment output: every tested pathway with overlap, P, FDR and genes; and the significant pathways with their cluster |
 | `ora_sens_*_all_tested.csv`, `ora_sens_*_significant_clustered.csv` | The same for the four sensitivity analyses (`all_organisms`, `records_ge2`, `direct_record`, `mouse_ctd_background`) |
+| `ora_check_glut1_pde5_mapped_*.csv` | The primary analysis repeated with GLUT1 assigned to SLC2A1 and PDE5 to PDE5A (see below) |
 | `loso_analyses.csv` | The 12 leave-one-study-out analyses |
 | `table5_clusters.csv` | Table 5 of the manuscript with the sensitivity detail per analysis |
 | `background_reactome_annotated_genes.txt`, `background_restricted_mouse_ctd_genes.txt` | The two background gene sets |
@@ -52,6 +53,8 @@ python scripts/run_all.py
 ## Why GLUT1 and PDE5 were excluded
 
 GLUT1 (CTD Gene ID 38109) and PDE5 (Gene ID 582146, no organism recorded) are not entries of the NCBI human gene annotation, so the mapping to a human symbol is not given by the CTD record. SLC2A1 and PDE5A are already present as separate CTD entries with their own interaction records. Assigning GLUT1 and PDE5 to them would have been an inference that merges records which CTD keeps apart. Both entries are therefore excluded and listed in `outputs/excluded_identifiers.csv`; the PMID of the excluded PDE5 entry (21714539) is not counted among the 56 articles of the 77 mapped genes.
+
+Effect of the exclusion: when GLUT1 (one *Mus musculus* record, PMID 38059649) is assigned to SLC2A1 and PDE5 to PDE5A and both are added to the 35 primary genes, the over-representation analysis gives the same 24 pathways in the same 12 clusters, with no additional pathway (`ora_summary.json`, key `glut1_pde5_mapping_check`).
 
 ## Reproducibility notes
 

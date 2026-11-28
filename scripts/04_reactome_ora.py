@@ -95,6 +95,16 @@ for tag, (genes, bg) in variants.items():
                              clusters=int(cc.cluster.nunique()) if len(cc) else 0, primary_clusters_recovered=int(sum(rec.values())))
     print(tag, sens_summary[tag])
 
+# ------------------------------------------------------------------ check: effect of the two excluded identifiers
+# GLUT1 (CTD Gene ID 38109, one Mus musculus record) is assigned to SLC2A1 and PDE5 (Gene ID 582146) to PDE5A, which is
+# the resolution that the main analysis does not make; the primary analysis is repeated with both added.
+d, sig, N, n = run(sorted(set(PRIMARY) | {"SLC2A1", "PDE5A"}), tag="check_glut1_pde5_mapped")
+rec = recovered(sig)
+mapping_check = dict(input_genes=len(PRIMARY) + 2, input_in_background=n, pathways=len(sig),
+                     clusters=int(cluster(sig).cluster.nunique()), primary_clusters_recovered=int(sum(rec.values())),
+                     pathways_not_in_primary=len(set(sig.pathway) - set(base.pathway)))
+print("check_glut1_pde5_mapped", mapping_check)
+
 # ------------------------------------------------------------------ leave-one-study-out
 mouse_p = {r.human_symbol: set(p for p in r.pmids_mouse.replace(" ", "").split("|") if p) for r in m[m.in_primary_set == "Yes"].itertuples()}
 sole = {}
@@ -131,6 +141,6 @@ print(pd.DataFrame(rows)[["cluster", "representative_pathway", "overlap", "pathw
                           "max_cluster_genes_from_one_article", "loso_robust", "sensitivity"]].to_string())
 
 json.dump(dict(primary=dict(background=N0, input=n0, pathways_tested=len(d0), significant_pathways=len(sig0), clusters=nclust),
-               sensitivity=sens_summary, loso_analyses=len(sole),
+               sensitivity=sens_summary, glut1_pde5_mapping_check=mapping_check, loso_analyses=len(sole),
                sens_restricted_background_size=len(BG_MOUSE)),
           open(os.path.join(OUT, "ora_summary.json"), "w"), indent=1)

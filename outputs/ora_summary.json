@@ -40,6 +40,14 @@
    "primary_clusters_recovered": 10
   }
  },
+ "glut1_pde5_mapping_check": {
+  "input_genes": 37,
+  "input_in_background": 37,
+  "pathways": 24,
+  "clusters": 12,
+  "primary_clusters_recovered": 12,
+  "pathways_not_in_primary": 0
+ },
  "loso_analyses": 12,
  "sens_restricted_background_size": 10405
 }
