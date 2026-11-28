@@ -61,7 +61,7 @@ Effect of the exclusion: when GLUT1 (one *Mus musculus* record, PMID 38059649) i
 1. **CTD file date.** The manuscript used the CTD interaction file of 29 September 2026. CTD overwrites its files every month, so this run used the file in `outputs/input_manifest.tsv` (Last-Modified 29 October 2026). For sildenafil citrate the result is identical: all 79 identifiers, all 77 human symbols, all article counts and all PMIDs agree with Supplementary Table S1 (`comparison_with_frozen_S1.txt`). The SHA-256 of the September file recorded in the Methods cannot be verified.
 2. **Reactome.** Release 97 is archived and is read from `ReactomePathways.gmt`. Its 11,990 genes and the pathway sizes agree with Table 5.
 3. **Software versions.** The Methods state NumPy 2.5 and NetworkX 3.7; this run used NumPy 2.4.4 and NetworkX 3.6.1 (`outputs/environment.txt`). Results do not depend on this: the Louvain partition is the same for seed 42.
-4. **Layout of Supplementary Figure S1.** Edges, edge weights, communities and colours come from the data; node positions are a layout and differ from the earlier version of the figure.
+4. **Layout of Supplementary Figure S1.** Edges, edge weights, communities and colours come from the data. Node positions are only a layout: they start from the arrangement of the earlier version of the figure and are moved apart as far as needed to avoid overlaps with the larger labels (`scripts/05_figure_S1.py`).
 
 ## Agreement with the manuscript
 
